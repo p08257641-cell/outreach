@@ -72,6 +72,14 @@ export default function Contact() {
                 >
                   WhatsApp
                 </a>
+                <a
+                  href={siteConfig.social.telegram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
+                >
+                  Telegram
+                </a>
               </div>
             </div>
           </div>

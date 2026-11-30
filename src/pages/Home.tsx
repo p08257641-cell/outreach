@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from "motion/react";
 import AnimatedText from "@/components/ui/AnimatedText";
-import { ArrowUpRight, BookOpen, HeartHandshake, Play, Sparkles } from "lucide-react";
+import { ArrowUpRight, BookOpen, Headphones, HeartHandshake, Play, Sparkles } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import HeroSection from "@/components/home/HeroSection";
 import WelcomeSection from "@/components/home/WelcomeSection";
@@ -129,26 +129,49 @@ export default function Home() {
         </p>
       </AnimatedText>
 
-      {siteConfig.social.youtube && (
-        <AnimatedText delay={0.25}>
-          <a
-            href={siteConfig.social.youtube}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-7 inline-flex items-center gap-3 rounded-full bg-clear-sky px-6 py-3.5 text-sm font-extrabold text-white shadow-[0_12px_40px_rgba(54,117,226,0.32)] transition duration-300 hover:-translate-y-1 hover:bg-clear-sky-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fresh-yellow motion-reduce:transform-none sm:mt-9 sm:px-7 sm:py-4"
-          >
-            <Play
-              className="h-4 w-4 fill-current"
-              aria-hidden="true"
-            />
-            Watch Our Messages
-            <ArrowUpRight
-              className="h-4 w-4"
-              aria-hidden="true"
-            />
-          </a>
-        </AnimatedText>
-      )}
+      <div className="mt-7 flex flex-wrap items-center gap-3.5 sm:mt-9">
+        {siteConfig.social.telegram && (
+          <AnimatedText delay={0.25}>
+            <a
+              href={siteConfig.social.telegram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-full bg-clear-sky px-6 py-3.5 text-sm font-extrabold text-white shadow-[0_12px_40px_rgba(54,117,226,0.32)] transition duration-300 hover:-translate-y-1 hover:bg-clear-sky-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fresh-yellow motion-reduce:transform-none sm:px-7 sm:py-4"
+            >
+              <Headphones
+                className="h-4 w-4"
+                aria-hidden="true"
+              />
+              Listen on Telegram
+              <ArrowUpRight
+                className="h-4 w-4"
+                aria-hidden="true"
+              />
+            </a>
+          </AnimatedText>
+        )}
+
+        {siteConfig.social.youtube && (
+          <AnimatedText delay={0.32}>
+            <a
+              href={siteConfig.social.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-6 py-3.5 text-sm font-extrabold text-white backdrop-blur transition duration-300 hover:-translate-y-1 hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fresh-yellow motion-reduce:transform-none sm:px-7 sm:py-4"
+            >
+              <Play
+                className="h-4 w-4 fill-current"
+                aria-hidden="true"
+              />
+              Watch on YouTube
+              <ArrowUpRight
+                className="h-4 w-4"
+                aria-hidden="true"
+              />
+            </a>
+          </AnimatedText>
+        )}
+      </div>
     </div>
 
     <motion.div

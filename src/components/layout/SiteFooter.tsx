@@ -6,6 +6,7 @@ import {
   Instagram,
   Youtube,
   MessageCircle,
+  Send,
   ArrowUp,
 } from "lucide-react";
 
@@ -25,6 +26,11 @@ export default function SiteFooter() {
       label: "WhatsApp Channel",
       href: siteConfig.social.whatsapp,
       icon: MessageCircle,
+    },
+    {
+      label: "Telegram Channel",
+      href: siteConfig.social.telegram,
+      icon: Send,
     },
   ].filter((social) => Boolean(social.href));
 

@@ -15,7 +15,7 @@ export const footerNav = {
   explore: mainNav,
   resources: [
     { label: "Message Summaries", to: "/blog" },
-    { label: "Listen", to: "/#resources" },
+    { label: "Listen", to: "/listen" },
     { label: "Discover Your Purpose", to: "/#about" },
     { label: "Ask a Question", to: "/contact" },
     { label: "Get Help", to: "/contact" },

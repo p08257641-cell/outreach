@@ -18,14 +18,14 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/ephesusgatheringsworldwide/",
     youtube: "https://www.youtube.com/@ephesusgatheringsworldwide",
     whatsapp: "https://whatsapp.com/channel/0029VaAKoAFDZ4LUxGNPze0t",
+    telegram: "https://t.me/+pquaVSoSaEYyNzRk",
   },
   forms: {
     joinUs:
       "https://docs.google.com/forms/d/e/1FAIpQLSdldOnqezoEXBhQ1JW9BEKK0ZEz-PUXoQZ97XwCHRWXekf_jA/viewform",
     getHelp:
       "https://docs.google.com/forms/d/e/1FAIpQLSdt-X2ctnDnTeX0vMaCR4ZC8jNSiUD7yhYprSzcSn5TbOyzRA/viewform",
-    listen:
-      "https://docs.google.com/forms/d/e/1FAIpQLSd_K9MJQYUmTGoNCGf4Auhh28Fd6lRSlRRHTxhbDus9DZFd0w/viewform",
+    listen: "https://t.me/+pquaVSoSaEYyNzRk",
   },
 };
 
