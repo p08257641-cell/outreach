@@ -3,9 +3,9 @@ import { useEffect, useRef, useState } from "react";
 
 const stats = [
   { value: 4, label: "Schools Reached", description: "Reaching students across the region" },
-  { value: 6, label: "Outreaches", description: "Lives touched through our programs" },
-  { value: 2856, label: "Bibles Shared", description: "Sharing the Word of God" },
-  { value: 3003, label: "Recorded Decisions for Christ", description: "Lives responding to the gospel" },
+  { value: 7, label: "Outreaches", description: "Lives touched through our programs" },
+  { value: 3229, label: "Bibles Shared", description: "Sharing the Word of God" },
+  { value: 3346, label: "Recorded Decisions for Christ", description: "Lives responding to the gospel" },
 ];
 
 function Counter({ value }: { value: number }) {
