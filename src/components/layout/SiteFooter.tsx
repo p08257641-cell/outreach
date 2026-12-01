@@ -2,10 +2,7 @@ import {
   Phone,
   Mail,
   MapPin,
-  Facebook,
   Instagram,
-  Youtube,
-  MessageCircle,
   Send,
   ArrowUp,
 } from "lucide-react";
@@ -36,15 +33,8 @@ export default function SiteFooter() {
   const location = useLocation();
 
   const socials = [
-    { label: "Facebook", href: siteConfig.social.facebook, icon: Facebook },
     { label: "Instagram", href: siteConfig.social.instagram, icon: Instagram },
     { label: "TikTok", href: siteConfig.social.tiktok, icon: TikTokIcon },
-    { label: "YouTube", href: siteConfig.social.youtube, icon: Youtube },
-    {
-      label: "WhatsApp Channel",
-      href: siteConfig.social.whatsapp,
-      icon: MessageCircle,
-    },
     {
       label: "Telegram Channel",
       href: siteConfig.social.telegram,

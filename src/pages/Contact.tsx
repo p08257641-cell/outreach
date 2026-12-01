@@ -1,9 +1,27 @@
+import { Instagram, Send } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import PageHero from "@/components/ui/PageHero";
 import ContactCard from "@/components/ui/ContactCard";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
 import { aboutImages } from "@/data/images";
+
+function TikTokIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+    </svg>
+  );
+}
 
 export default function Contact() {
   return (
@@ -41,51 +59,30 @@ export default function Contact() {
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <a
-                  href={siteConfig.social.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
-                >
-                  Facebook
-                </a>
-                <a
                   href={siteConfig.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
                 >
+                  <Instagram className="h-4 w-4" aria-hidden="true" />
                   Instagram
                 </a>
                 <a
                   href={siteConfig.social.tiktok}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
                 >
+                  <TikTokIcon className="h-4 w-4" />
                   TikTok
-                </a>
-                <a
-                  href={siteConfig.social.youtube}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
-                >
-                  YouTube
-                </a>
-                <a
-                  href={siteConfig.social.whatsapp}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
-                >
-                  WhatsApp
                 </a>
                 <a
                   href={siteConfig.social.telegram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-navy-700 ring-1 ring-cloud-dark transition hover:bg-royal-500 hover:text-white"
                 >
+                  <Send className="h-4 w-4" aria-hidden="true" />
                   Telegram
                 </a>
               </div>
