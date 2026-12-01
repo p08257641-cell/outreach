@@ -1,10 +1,18 @@
+import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { Link } from "react-router-dom";
 import {
   CalendarDays,
   Clock3,
   MapPin,
   ArrowUpRight,
   ArrowRight,
+  BookOpen,
+  Users,
+  FileText,
+  Smartphone,
+  Copy,
+  Check,
 } from "lucide-react";
 
 import { upcomingEvents } from "@/data/upcomingEvents";
@@ -12,6 +20,13 @@ import AnimatedText from "@/components/ui/AnimatedText";
 
 export default function UpcomingEventsSection() {
   const reducedMotion = useReducedMotion();
+  const [copied, setCopied] = useState(false);
+
+  const handleCopyMoMo = () => {
+    navigator.clipboard?.writeText("0530469681");
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
 
   return (
     <section
@@ -127,27 +142,122 @@ export default function UpcomingEventsSection() {
             ))}
           </div>
         ) : (
-          <div className="mx-auto mt-10 max-w-2xl rounded-[26px] border border-blue-smoke-100 bg-white px-5 py-10 text-center shadow-sm sm:mt-12 sm:px-8 sm:py-12">
-            <CalendarDays className="mx-auto h-10 w-10 text-clear-sky-600" />
+          <motion.div
+            initial={reducedMotion ? false : { opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.65 }}
+            className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-[28px] border border-blue-smoke-100 bg-white shadow-[0_14px_45px_rgba(14,58,134,0.08)] sm:mt-12"
+          >
+            <div className="grid items-center lg:grid-cols-[1.05fr_0.95fr]">
+              <div className="bg-blue-smoke-950 p-3 sm:p-4">
+                <img
+                  src="/events/1-bag-1-soul.jpg"
+                  alt="1 Bag. 1 Soul. — Sponsor a Bible, Convert Companion, and Gospel Tract for GH₵40. MoMo Number: 0530469681, Reference: IBP"
+                  loading="lazy"
+                  className="h-auto w-full rounded-[20px] object-contain"
+                />
+              </div>
 
-            <h3 className="mt-5 text-2xl font-extrabold text-blue-smoke-900">
-              New Events Coming Soon
-            </h3>
+              <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
+                <span className="inline-flex w-fit items-center rounded-full bg-clear-sky-50 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.18em] text-clear-sky-600">
+                  Outreach Campaign
+                </span>
 
-            <p className="mx-auto mt-4 max-w-md leading-7 text-ink-light">
-              We are preparing more opportunities to connect,
-              serve, and make a difference. Get in touch to
-              learn about upcoming activities.
-            </p>
+                <h3 className="mt-4 text-3xl font-black tracking-tight text-blue-smoke-900 sm:text-4xl">
+                  1 Bag. <span className="text-clear-sky">1 Soul.</span>
+                </h3>
 
-            <a
-              href="#contact"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-clear-sky px-7 py-3.5 text-sm font-bold text-white transition hover:bg-clear-sky-600"
-            >
-              Contact Our Team
-              <ArrowRight className="h-4 w-4" />
-            </a>
-          </div>
+                <p className="mt-4 text-base leading-7 text-ink-light">
+                  Your gift can put God&apos;s Word into the hands of someone
+                  searching for hope. For just{" "}
+                  <span className="font-extrabold text-blue-smoke-900">
+                    GH₵40
+                  </span>
+                  , you can sponsor one bag for one soul.
+                </p>
+
+                <div className="mt-6">
+                  <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-blue-smoke-800">
+                    Each Bag Contains:
+                  </p>
+                  <ul className="mt-3 space-y-2.5 text-sm font-semibold text-blue-smoke-900">
+                    <li className="flex items-center gap-3">
+                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-clear-sky-50 text-clear-sky-600">
+                        <BookOpen className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      A Bible
+                    </li>
+                    <li className="flex items-center gap-3">
+                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-clear-sky-50 text-clear-sky-600">
+                        <Users className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      A Convert Companion
+                    </li>
+                    <li className="flex items-center gap-3">
+                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-clear-sky-50 text-clear-sky-600">
+                        <FileText className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      Gospel Tract
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="mt-6 rounded-2xl border border-blue-smoke-100 bg-blue-smoke-50/70 p-4 sm:p-5">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-blue-smoke-900 text-fresh-yellow">
+                        <Smartphone className="h-5 w-5" aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-clear-sky-600">
+                          MoMo Number
+                        </p>
+                        <p className="text-lg font-black tracking-wide text-blue-smoke-900">
+                          0530469681
+                        </p>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={handleCopyMoMo}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-blue-smoke-200 bg-white px-3.5 py-2 text-xs font-bold text-blue-smoke-900 transition hover:border-clear-sky hover:text-clear-sky-600"
+                    >
+                      {copied ? (
+                        <>
+                          <Check className="h-3.5 w-3.5 text-grass-green" aria-hidden="true" />
+                          Copied
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                          Copy Number
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  <p className="mt-3 border-t border-blue-smoke-100 pt-3 text-sm font-semibold text-ink-light">
+                    Reference:{" "}
+                    <span className="font-extrabold text-blue-smoke-900">
+                      IBP
+                    </span>
+                  </p>
+                </div>
+
+                <div className="mt-7 flex flex-wrap items-center gap-3">
+                  <Link
+                    to="/contact"
+                    className="inline-flex items-center gap-2 rounded-full bg-clear-sky px-7 py-3.5 text-sm font-bold text-white transition hover:bg-clear-sky-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clear-sky"
+                  >
+                    Partner With Us
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </motion.div>
         )}
       </div>
     </section>
