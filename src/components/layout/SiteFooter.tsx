@@ -14,6 +14,23 @@ import { Link, useLocation } from "react-router-dom";
 import { siteConfig } from "@/data/site";
 import { footerNav } from "@/data/navigation";
 
+function TikTokIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+    </svg>
+  );
+}
+
 export default function SiteFooter() {
   const year = new Date().getFullYear();
   const location = useLocation();
@@ -21,6 +38,7 @@ export default function SiteFooter() {
   const socials = [
     { label: "Facebook", href: siteConfig.social.facebook, icon: Facebook },
     { label: "Instagram", href: siteConfig.social.instagram, icon: Instagram },
+    { label: "TikTok", href: siteConfig.social.tiktok, icon: TikTokIcon },
     { label: "YouTube", href: siteConfig.social.youtube, icon: Youtube },
     {
       label: "WhatsApp Channel",

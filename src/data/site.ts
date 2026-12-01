@@ -15,7 +15,8 @@ export const siteConfig = {
   },
   social: {
     facebook: "https://web.facebook.com/profile.php?id=61558894460389",
-    instagram: "https://www.instagram.com/ephesusgatheringsworldwide/",
+    instagram: "https://www.instagram.com/egw_missionsoutreach?exln=OTZ5NDM3azNtMTMw",
+    tiktok: "https://www.tiktok.com/@egw_missionsoutre0?_r=1&_t=ZS-9B9PKXG78BL",
     youtube: "https://www.youtube.com/@ephesusgatheringsworldwide",
     whatsapp: "https://whatsapp.com/channel/0029VaAKoAFDZ4LUxGNPze0t",
     telegram: "https://t.me/+pquaVSoSaEYyNzRk",
