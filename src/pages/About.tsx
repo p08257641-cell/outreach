@@ -38,7 +38,7 @@ export default function About() {
             <div>
               <SectionHeading
                 eyebrow="Our Story"
-                title="Reaching Young People Since 2018"
+                title={`Reaching Young People Since ${siteConfig.foundedYear}`}
                 subtitle={`${siteConfig.name} began with a simple vision: to bring the hope of the gospel to students and young people in schools and communities.`}
               />
               <div className="mt-6 space-y-4 text-ink leading-relaxed">

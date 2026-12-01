@@ -5,7 +5,7 @@ export const siteConfig = {
   greeting: "Shalom, Beloved.",
   shortDescription:
     "Join our vibrant community as we reach out to high schools across the nation, sharing hope, building relationships, and making a lasting impact in young lives.",
-  foundedYear: 2018,
+  foundedYear: 2024,
   contact: {
     phone: "+233 20 194 4006",
     phoneHref: "tel:+233201944006",
