@@ -1,13 +1,12 @@
-import { ArrowUpRight, Users, Headphones, HeartHandshake, MessageCircle, Compass } from "lucide-react";
+import { ArrowUpRight, Users, Headphones, HeartHandshake, MessageCircle } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { siteConfig } from "@/data/site";
 
 const cards = [
   { icon: Users, title: "Join Us", description: "Volunteer and be part of the mission.", to: siteConfig.forms.joinUs, bg: "bg-blue-smoke-50", border: "border-blue-smoke-200", iconColor: "text-blue-smoke", hover: "hover:border-blue-smoke/50", accent: "#0E3A86" },
-  { icon: Headphones, title: "Listen", description: "Access audio messages on Telegram.", to: "https://t.me/+pquaVSoSaEYyNzRk", bg: "bg-clear-sky-50", border: "border-clear-sky-200", iconColor: "text-clear-sky-600", hover: "hover:border-clear-sky/50", accent: "#3675E2" },
+  { icon: Headphones, title: "Listen", description: "Access messages designed to establish you in the truth of salvation and ground your faith in Christ.", to: siteConfig.social.telegram, bg: "bg-clear-sky-50", border: "border-clear-sky-200", iconColor: "text-clear-sky-600", hover: "hover:border-clear-sky/50", accent: "#3675E2" },
   { icon: HeartHandshake, title: "Get Help", description: "Reach out for support and prayer.", to: siteConfig.forms.getHelp, bg: "bg-grass-green-50", border: "border-grass-green-200", iconColor: "text-grass-green", hover: "hover:border-grass-green/50", accent: "#1D7A32" },
   { icon: MessageCircle, title: "Ask a Question", description: "Curious about faith? Ask us.", to: "https://docs.google.com/forms/d/e/1FAIpQLSfXUoMpTi7dg07cVBtERloi4zZ9MRrvFOo0LOQHQBWrlYEDYA/viewform", bg: "bg-antique-gold-50", border: "border-antique-gold-200", iconColor: "text-antique-gold-700", hover: "hover:border-antique-gold/60", accent: "#B08A25" },
-  { icon: Compass, title: "Discover Your Purpose", description: "Explore your calling and gifts.", to: siteConfig.social.youtube, bg: "bg-burgundy-50", border: "border-burgundy-200", iconColor: "text-burgundy", hover: "hover:border-burgundy/50", accent: "#7F102C" },
 ] as const;
 
 export default function WelcomeSection() {
@@ -22,11 +21,11 @@ export default function WelcomeSection() {
             <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-ink-light sm:mt-6 sm:text-lg sm:leading-8">We are {siteConfig.name}, a Christian outreach organization reaching students and young people with the hope of the gospel. Through school outreach, mentorship, and community gatherings, we share faith, build meaningful relationships, and inspire lasting transformation.</p>
           </motion.div>
         </div>
-        <div className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((card, index) => {
             const Icon = card.icon;
             return (
-              <motion.div key={card.title} className="h-full last:sm:col-span-2 last:lg:col-span-1" initial={reducedMotion ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.55, delay: reducedMotion ? 0 : index * 0.08 }}>
+              <motion.div key={card.title} className="h-full" initial={reducedMotion ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.55, delay: reducedMotion ? 0 : index * 0.08 }}>
                 <a href={card.to} target="_blank" rel="noopener noreferrer" className={`group flex h-full min-h-[190px] flex-col rounded-[24px] border p-5 shadow-[0_6px_20px_rgba(14,58,134,0.03)] transition-[transform,box-shadow,border-color] duration-300 motion-safe:hover:-translate-y-1.5 hover:shadow-[0_22px_55px_rgba(14,58,134,0.12)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clear-sky sm:min-h-[240px] sm:p-6 ${card.bg} ${card.border} ${card.hover}`}>
                   <span className={`grid h-12 w-12 place-items-center rounded-2xl bg-white/80 shadow-sm transition-colors duration-300 group-hover:bg-white ${card.iconColor}`}><Icon className="h-6 w-6" aria-hidden="true" /></span>
                   <h3 className="mt-6 text-lg font-extrabold tracking-tight text-blue-smoke-900 sm:mt-8">{card.title}</h3>
