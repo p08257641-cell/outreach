@@ -47,14 +47,14 @@ export default function UpcomingEventsSection() {
               id="events-title"
               className="mt-4 text-3xl font-black tracking-[-0.045em] text-blue-smoke-900 min-[400px]:text-4xl sm:text-5xl"
             >
-              Upcoming{" "}
-              <span className="text-clear-sky">Events.</span>
+              Become a{" "}
+              <span className="text-clear-sky">Partner.</span>
             </h2>
           </AnimatedText>
 
           <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-ink-light">
-            Join us for meaningful gatherings, school outreach
-            programs, and opportunities to grow in faith.
+            Partner with us as we place God&apos;s Word into the hands of
+            new believers and transform young lives.
           </p>
         </div>
 
