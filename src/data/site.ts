@@ -9,8 +9,8 @@ export const siteConfig = {
   contact: {
     phone: "+233 20 194 4006",
     phoneHref: "tel:+233201944006",
-    email: "admin@ephesusgatheringsworldwide.com",
-    emailHref: "mailto:admin@ephesusgatheringsworldwide.com",
+    email: "ephesusgatherings2020@gmail.com",
+    emailHref: "mailto:ephesusgatherings2020@gmail.com",
     address: "Mikaddo Plaza, Labone Junction",
   },
   social: {

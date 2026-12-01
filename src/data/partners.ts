@@ -11,8 +11,8 @@ export const partners: Partner[] = [
     image: "/partners/ephesus-gatherings.png", 
   },
   {
-    name: "Ephesus Gatherings Worldwide Partners",
-    image: "/partners/ephesus-worldwide-partners.png",
+    name: "Intimacy Fire Ministries",
+    image: "/partners/intimacy-fire.png",
   },
 ];
 
