@@ -1,12 +1,10 @@
 import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { Link } from "react-router-dom";
 import {
   CalendarDays,
   Clock3,
   MapPin,
   ArrowUpRight,
-  ArrowRight,
   BookOpen,
   Users,
   FileText,
@@ -244,16 +242,6 @@ export default function UpcomingEventsSection() {
                       IBP
                     </span>
                   </p>
-                </div>
-
-                <div className="mt-7 flex flex-wrap items-center gap-3">
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 rounded-full bg-clear-sky px-7 py-3.5 text-sm font-bold text-white transition hover:bg-clear-sky-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clear-sky"
-                  >
-                    Partner With Us
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
                 </div>
               </div>
             </div>

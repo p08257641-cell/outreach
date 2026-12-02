@@ -9,7 +9,6 @@ import {
   Clock,
   FilterX,
   Search,
-  Sparkles,
   User,
 } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
@@ -230,8 +229,7 @@ export default function Blog() {
                         aria-hidden="true"
                         className="absolute inset-0 bg-gradient-to-t from-blue-smoke-950/70 via-transparent to-transparent"
                       />
-                      <span className="absolute left-5 top-5 inline-flex items-center gap-1.5 rounded-full bg-blue-smoke-900/85 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-[.14em] text-fresh-yellow backdrop-blur">
-                        <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span className="absolute left-5 top-5 inline-flex items-center rounded-full bg-blue-smoke-900/85 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-[.14em] text-fresh-yellow backdrop-blur">
                         Latest Summary
                       </span>
                     </Link>

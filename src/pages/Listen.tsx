@@ -6,7 +6,6 @@ import {
   Play,
   Send,
   Youtube,
-  Sparkles,
 } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import PageHero from "@/components/ui/PageHero";
@@ -143,7 +142,6 @@ export default function Listen() {
             {/* Read Message Summaries Callout */}
             <div className="mt-10 overflow-hidden rounded-[26px] border border-blue-smoke-100 bg-white p-7 text-center shadow-[0_10px_35px_rgba(14,58,134,0.04)] sm:p-9">
               <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-clear-sky-600">
-                <Sparkles className="h-4 w-4" aria-hidden="true" />
                 Prefer Reading?
               </span>
               <h3 className="mt-3 text-2xl font-black text-blue-smoke-900">

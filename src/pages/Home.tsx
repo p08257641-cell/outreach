@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from "motion/react";
 import AnimatedText from "@/components/ui/AnimatedText";
-import { ArrowUpRight, BookOpen, Headphones, HeartHandshake, Play, Sparkles } from "lucide-react";
+import { ArrowUpRight, BookOpen, Headphones, HeartHandshake, Play } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import HeroSection from "@/components/home/HeroSection";
 import WelcomeSection from "@/components/home/WelcomeSection";
@@ -193,12 +193,7 @@ export default function Home() {
         aria-hidden="true"
       />
 
-      <Sparkles
-        className="relative h-8 w-8 text-antique-gold sm:h-9 sm:w-9"
-        aria-hidden="true"
-      />
-
-      <p className="relative mt-6 font-serif text-2xl leading-snug tracking-tight text-white sm:mt-8 sm:text-3xl lg:text-4xl">
+      <p className="relative font-serif text-2xl leading-snug tracking-tight text-white sm:text-3xl lg:text-4xl">
         “Your word is a lamp to my feet and a light to my path.”
       </p>
 
