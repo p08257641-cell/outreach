@@ -151,7 +151,7 @@ export default function UpcomingEventsSection() {
               <div className="bg-blue-smoke-950 p-3 sm:p-4">
                 <img
                   src="/events/1-bag-1-soul.jpg"
-                  alt="1 Bag. 1 Soul. — Sponsor a Bible, Convert Companion, and Gospel Tract for GH₵40. MoMo Number: 0530469681, Reference: IBP"
+                  alt="1 Bag. 1 Soul. — Sponsor a Bible, Convert Companion, and Gospel Tract for GH₵40. MoMo Number: 0530469681, Reference: 1BP"
                   loading="lazy"
                   className="h-auto w-full rounded-[20px] object-contain"
                 />
@@ -244,7 +244,7 @@ export default function UpcomingEventsSection() {
                   <p className="mt-3 border-t border-blue-smoke-100 pt-3 text-sm font-semibold text-ink-light">
                     Reference:{" "}
                     <span className="font-extrabold text-blue-smoke-900">
-                      IBP
+                      <span className="font-['Roboto_Slab',Georgia,serif]">1</span>BP
                     </span>
                   </p>
                 </div>
