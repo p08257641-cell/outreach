@@ -3,7 +3,6 @@ import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
 import ScrollToTop from "@/components/ScrollToTop";
 import Home from "@/pages/Home";
-import Gallery from "@/pages/Gallery";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import Listen from "@/pages/Listen";
@@ -18,7 +17,6 @@ export default function App() {
       <main id="main-content" className="flex-1">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/gallery" element={<Gallery />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/listen" element={<Listen />} />
