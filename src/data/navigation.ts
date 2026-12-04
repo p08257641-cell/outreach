@@ -2,10 +2,8 @@ export interface NavItem { label: string; to: string; anchor?: boolean; }
 export const mainNav: NavItem[] = [
   { label: "Home", to: "/" },
   { label: "About", to: "/#about", anchor: true },
-  { label: "Programs", to: "/#programs", anchor: true },
-  { label: "Gallery", to: "/gallery" },
   { label: "Blog", to: "/blog" },
-  { label: "Events", to: "/#events", anchor: true },
+  { label: "Partner", to: "/#partner", anchor: true },
   { label: "Resources", to: "/#resources", anchor: true },
   { label: "Testimonies", to: "/#testimonies", anchor: true },
   { label: "Contact", to: "/contact" },
