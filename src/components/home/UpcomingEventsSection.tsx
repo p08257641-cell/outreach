@@ -163,7 +163,12 @@ export default function UpcomingEventsSection() {
                 </span>
 
                 <h3 className="mt-4 text-3xl font-black tracking-tight text-blue-smoke-900 sm:text-4xl">
-                  1 Bag. <span className="text-clear-sky">1 Soul.</span>
+                  <span className="font-['Roboto_Slab',Georgia,serif] tracking-normal">1</span>{" "}
+                  Bag.{" "}
+                  <span className="text-clear-sky">
+                    <span className="font-['Roboto_Slab',Georgia,serif] tracking-normal">1</span>{" "}
+                    Soul.
+                  </span>
                 </h3>
 
                 <p className="mt-4 text-base leading-7 text-ink-light">
