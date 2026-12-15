@@ -38,12 +38,13 @@ export default function TestimonialsCarousel({ testimonials }: { testimonials: T
           <ChevronLeft className="h-5 w-5" />
         </button>
 
-        <div className="flex gap-2">
+        <div className="flex max-w-full flex-wrap items-center justify-center gap-1.5 sm:gap-2">
           {testimonials.map((_, i) => (
             <button
               key={i}
               type="button"
               onClick={() => setIndex(i)}
+              aria-current={i === index ? "true" : undefined}
               className={cn(
                 "h-2 rounded-full transition-all duration-300",
                 i === index ? "w-8 bg-royal-500" : "w-2 bg-navy-200 hover:bg-navy-300"
@@ -63,6 +64,10 @@ export default function TestimonialsCarousel({ testimonials }: { testimonials: T
           <ChevronRight className="h-5 w-5" />
         </button>
       </div>
+
+      <p className="mt-3 text-center text-xs font-semibold tabular-nums text-clear-sky-600" aria-live="polite">
+        {String(index + 1).padStart(2, "0")} / {String(count).padStart(2, "0")}
+      </p>
     </div>
   );
 }
